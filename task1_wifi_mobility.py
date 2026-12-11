@@ -34,24 +34,25 @@ def topology():
     ap1 = net.addAccessPoint('ap1', mac='02:00:00:00:01:00',
                              ssid='UH-AP1-25104280', mode='g', channel='1',
                              position='20,60,0', range=30, model='DI524',
-                             passwd=STUDENT_ID, encrypt='wpa2',
+                             #passwd=STUDENT_ID, encrypt='wpa2',
                              failMode='standalone')
     ap2 = net.addAccessPoint('ap2', mac='02:00:00:00:02:00',
                              ssid='UH-AP2-25104280', mode='g', channel='6',
                              position='70,60,0', range=30, model='DI524',
-                             passwd=STUDENT_ID, encrypt='wpa2',
+                             #passwd=STUDENT_ID, encrypt='wpa2',
                              failMode='standalone')
 
     info('*** Creating stations (Class C 192.168.10.0/24)\n')
     # STA1: mobile hand-held device, starts inside AP1's area.
     sta1 = net.addStation('sta1', mac='02:00:00:00:00:01',
                           ip='192.168.10.1/24', position='15,40,0', range=30,
-                          passwd=STUDENT_ID, encrypt='wpa2',
+                          #passwd=STUDENT_ID, encrypt='wpa2',
                           min_v=1, max_v=5)
     # UDP: laptop that runs the iperf UDP server, fixed inside AP2's area.
     net.addStation('UDP', mac='02:00:00:00:00:02',
                          ip='192.168.10.2/24', position='75,45,0', range=30,
-                         passwd=STUDENT_ID, encrypt='wpa2')
+                         #passwd=STUDENT_ID, encrypt='wpa2'
+                  )
 
     info('*** Configuring propagation model\n')
     net.setPropagationModel(model='logDistance', exp=4)
