@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UH Campus Network Status - 25104280</title>
+  <style>
+    body { font-family: Arial, Helvetica, sans-serif; margin: 0; background: #f4f6f8; color: #1d2733; }
+    header { background: #003b5c; color: #ffffff; padding: 24px 32px; }
+    header h1 { margin: 0 0 6px 0; font-size: 28px; }
+    main { max-width: 860px; margin: 24px auto; padding: 0 16px; }
+    section { background: #ffffff; border-radius: 6px; padding: 18px 24px; margin-bottom: 18px; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { text-align: left; padding: 8px; border-bottom: 1px solid #dde3ea; }
+    .ok { color: #1a7f37; font-weight: bold; }
+    footer { text-align: center; font-size: 13px; color: #5b6b7b; padding: 16px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>University of Hertfordshire - Campus Network Status</h1>
+    <p>Static cloud page for 7COM2008 Wireless, Mobile and Cloud Networking (Task 3)</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>About this page</h2>
+      <p>This static website is stored in a GitHub repository and deployed as a
+         Render.com Static Site. It is fetched from host H1 inside a Mininet
+         emulation (H1 - s1 - s2 - s3 - NAT - Internet) using curl and w3m.</p>
+      <p>Student ID: <strong>25104280</strong></p>
+    </section>
+
+    <section>
+      <h2>Service status</h2>
+      <table>
+        <tr><th>Service</th><th>Location</th><th>Status</th></tr>
+        <tr><td>Wi-Fi (AP1 / AP2, WPA2)</td><td>Floor plan - Task 1</td><td class="ok">Online</td></tr>
+        <tr><td>SDN ring (ONOS)</td><td>Old and new buildings - Task 2</td><td class="ok">Online</td></tr>
+        <tr><td>Cloud web page</td><td>Render.com - Task 3</td><td class="ok">Online</td></tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>How it was deployed</h2>
+      <ol>
+        <li>index.html committed to a public GitHub repository.</li>
+        <li>Render.com: New &gt; Static Site &gt; connect the repository.</li>
+        <li>Build command left empty, publish directory set to <code>.</code></li>
+        <li>Render serves the page over HTTPS from its global CDN.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>7COM2008 Coursework 2026/27 - Hello from the real cloud!</footer>
+</body>
+</html>
