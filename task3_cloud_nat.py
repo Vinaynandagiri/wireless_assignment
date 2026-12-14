@@ -25,7 +25,7 @@ from mininet.cli import CLI
 from mininet.log import setLogLevel, info
 
 GATEWAY = '10.0.0.254'
-SITE_URL = 'https://wmcn-25104280.onrender.com'   # change to YOUR Render URL
+SITE_URL = 'https://wireless-tvyl.onrender.com'   # change to YOUR Render URL
 
 
 def cloud():
